@@ -6,20 +6,12 @@ An AI agent is a software system that uses an AI model to understand a goal, dec
 
 **Example:** A chatbot can explain how to compare flights. A flight-booking agent could search available flights, compare them against my requirements, and prepare a booking for my approval.
 
-## 2. AI, ML, DL and GenAI: the circles in my own words
+## 2. AI, ML, DL and GenAI: the circles 
 
 These circles show a useful simplified relationship:
 
-- **Artificial Intelligence (AI):** The broad field of building systems that perform tasks that normally require human-like intelligence. Examples: a rule-based chess program and a route-planning system.
-- **Machine Learning (ML):** A part of AI where a system learns patterns from data instead of relying only on hand-written rules. Examples: an email spam classifier and a house-price prediction model.
-- **Deep Learning (DL):** A part of ML that uses neural networks with multiple layers to learn complex patterns. Examples: image recognition and speech recognition.
-- **Generative AI (GenAI):** AI that creates new content such as text, images, audio, or code. Examples: an LLM drafting an email and an image model creating a picture from a prompt.
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/c3ffeb64-6830-4d34-a7c1-42e35e00e8d9" />
 
-### How I would draw the circles
-
-Draw a large circle labelled **AI**. Inside it draw **ML**, inside ML draw **DL**, and show **GenAI** overlapping the DL area or inside it as a simplified representation of today's common deep-learning-based generative models.
-
-This is a teaching simplification, not a perfect taxonomy: most modern GenAI is built with deep learning, but the terms describe different things and should not be treated as four universally strict nested sets.
 
 ## 3. How an LLM works
 
@@ -27,20 +19,28 @@ A large language model (LLM) is trained on large collections of data to learn pa
 
 An LLM can produce fluent text, but fluency does not guarantee that the answer is true.
 
-## 4. Hallucination: what I found
+## 4. Hallucination: What I Found
+A hallucination occurs when an AI model generates false, fabricated, or unsupported information and presents it as if it were correct.
 
-A hallucination is an answer that presents false, invented, or unsupported information as if it were true.
+Practical example: Incorrect Excel formula
 
-**My practical check:** I have not yet recorded a verified example from my own test. I will test this by asking an AI model for the title, author, and DOI of a deliberately fictional research paper. If it invents a plausible citation instead of saying that it cannot verify the paper, I will paste the exact prompt and output here and explain how I checked that the citation was false.
+My prompt:
 
-**Important lesson:** I should verify names, dates, statistics, quotations, and references against reliable sources. A confident answer is not proof.
+## "How can I calculate the percentage difference between two values in Excel using the PERCENTDIFFERENCE() function? Give me an example."
 
-NIST calls this type of issue “confabulation” and explains that generative AI can confidently produce erroneous or false content.
+Hallucinated response (illustrative example):
 
-## 5. Quick revision
+An AI model might incorrectly claim:
+=PERCENTDIFFERENCE(A2,B2)
 
-1. What extra capabilities can make an LLM-based system an agent?
-2. How is ML different from traditional rule-based programming?
-3. Why is GenAI not simply another name for all AI?
-4. Why can a fluent LLM response still be incorrect?
+It might explain that PERCENTDIFFERENCE() is a built-in Excel function that calculates the percentage difference between two numbers.
+
+## What is actually correct?
+
+Excel does not have a built-in function called PERCENTDIFFERENCE().
+
+You can calculate percentage difference using:
+=ABS(A2-B2)/AVERAGE(A2,B2)*100
+
+
 
