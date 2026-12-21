@@ -82,7 +82,7 @@ Each day will include:
 | Day | Topic | Status | Notes |
 |---|---|---|---|
 | 01 | What is an AI Agent? AI vs ML vs DL vs GenAI | ☑️ Done | [day01.md](daily/day01.md) |
-| 02 | Setup and first LLM call | ⬜ Pending | |
+| 02 | Setup and first LLM call | ⬜ Pending | [day02.md](daily/day02.md) |
 | 03 | Open and closed models | ⬜ Pending | |
 | 04 | Prompt templates and chains | ⬜ Pending | |
 | 05 | Structured output | ⬜ Pending | |
