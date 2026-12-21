@@ -1,3 +1,7 @@
+<img width="1080" height="1350" alt="image" src="https://github.com/user-attachments/assets/2d8c66d5-db8c-4fbc-9063-26ffa8befedc" />
+
+
+
 # Day 01: What is an AI Agent?
 
 ## 1. What I learned
